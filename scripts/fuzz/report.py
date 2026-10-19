@@ -22,6 +22,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 STAT = re.compile(r"^stat::(\w+):\s+(\d+)")
 STATUS = re.compile(r"cov: (\d+) ft: (\d+) corp: (\d+)/")
 EDGES = re.compile(r"Loaded \d+ modules\s+\((\d+) inline 8-bit counters\)")
